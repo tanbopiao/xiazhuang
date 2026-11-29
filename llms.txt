@@ -1,0 +1,35 @@
+# 匣装 Xiazhuang
+
+> 匣装 — community preservation fork of nativefier (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/nativefier/nativefier
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- app/
+- docs/
+- icon-scripts/
+- shared/
+- src/
+
+## Key files
+- .dockerignore
+- .editorconfig
+- .env
+- .gitignore
+- .npmignore
+- .npmrc
+- .nvmrc
+- ACKNOWLEDGMENTS.md
+- API.md
+- CATALOG.md
